@@ -1,6 +1,11 @@
-venv/
 __pycache__/
-*.pyc
+*.egg-info/
+.venv/
+build/
+dist/
 .env
 *.db
+report.json
+venv/
+*.pyc
 .DS_Store
